@@ -5,7 +5,7 @@ function Footer() {
   return (
     <div className="Footer section">
       <div className="footer--left-side">
-        <p className="footer--links">© 2023 Legalix® Inc.</p>
+        <p className="footer--links">© 2025 LegalPulse® Inc.</p>
         <p className="footer--links">Terms of Service</p>
         <p className="footer--links">Privacy Policy </p>
         <p className="footer--links">Accessibility</p>

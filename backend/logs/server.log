@@ -1,0 +1,17 @@
+2025-03-27T16:53:02.516Z [info]: Server is running on port 5000
+2025-03-27T16:53:02.623Z [error]: Database connection failed: password authentication failed for user "nyaypath_user"
+2025-03-27T16:57:04.534Z [info]: Server is running on port 5000
+2025-03-27T16:57:04.644Z [info]: Connected to the database
+2025-03-27T16:57:46.778Z [info]: Default route hit
+2025-03-27T17:05:43.581Z [info]: Default route hit
+2025-03-27T17:05:45.243Z [info]: Default route hit
+2025-03-27T17:24:26.508Z [info]: Default route hit
+2025-03-27T17:35:18.552Z [info]: Default route hit
+2025-03-27T17:36:18.422Z [info]: Default route hit
+2025-03-27T17:42:08.069Z [info]: Server is running on port 5000
+2025-03-27T17:42:08.165Z [info]: Connected to the database
+2025-03-27T17:42:17.325Z [info]: Default route hit
+2025-03-27T17:43:25.095Z [info]: Default route hit
+2025-03-27T17:44:38.968Z [info]: Default route hit
+2025-03-27T17:51:31.385Z [info]: Default route hit
+2025-03-27T17:52:20.467Z [info]: Default route hit

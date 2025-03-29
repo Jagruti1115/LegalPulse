@@ -88,8 +88,7 @@ function App() {
             class="btn btn-primary dropdown-toggle"
             type="button"
             data-bs-toggle="dropdown"
-            aria-expanded="false"
-          >
+            aria-expanded="false">
             Select City
           </button>
           <ul class="dropdown-menu">
